@@ -1,16 +1,24 @@
-## Hi there 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Pavithra%20M&fontSize=50&animation=fadeIn" width="100%" />
 
-<!--
-**Pavithra-2007/Pavithra-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Final-year+B.Tech+IT+Student;AWS+Certified+Solutions+Architect+-+Associate;Full-Stack+%26+React+Native+Developer" alt="Typing intro" />
+</p>
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 Information Technology, Kongu Engineering College
+- 💻 Interested in full-stack software engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,aws,docker,kubernetes,git,github" alt="Tech stack" />
+</p>
+
+## 🔥 GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pavithra-2007&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+## 🐍 Contributions
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pavithra-2007/Pavithra-2007/output/github-snake.svg" alt="Contribution snake" />
+</p>

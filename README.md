@@ -6,7 +6,6 @@
 
 ## 🚀 About Me
 - 🎓 B.Tech IT, Kongu Engineering College (2024–2028)
-- 💼 Software Development at Tekriq Technologies (Oct 2026 – Present): React Native UI and testing
 - 🧠 Interests: DSA and DBMS
 - 🗣️ English, Tamil, Hindi (beginner)
 
@@ -20,14 +19,8 @@
 |---|---|---|
 | [KANORA](https://github.com/Pavithra-2007/kanora) | Japanese learning on web and mobile | Next.js, Express, MongoDB |
 | [DSA Tracker](https://github.com/Pavithra-2007/dsatracker) | LeetCode sync, streaks, analytics | MERN, GraphQL |
-| [Resume Analyser](https://github.com/Pavithra-2007/Resume-Analyser) | Scores resumes, finds gaps | HTML, CSS, JS |
 | [QuickSort Visualizer](https://github.com/Pavithra-2007/quicksort-algo) | Animated sorting steps | Canvas, JS |
 
-## 🏆 Certifications & Achievements
-- ☁️ AWS Certified Solutions Architect – Associate (Dec 2026)
-- 🥈 2nd Prize, Projectskill: LifeLink hospital management system
-- 📜 Human Computer Interaction (NPTEL)
-- 📜 Frontend Web Development (Infosys Springboard)
 
 ## 🐍 Contributions
 <p align="center">

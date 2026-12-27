@@ -22,3 +22,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Pavithra-2007/Pavithra-2007/output/github-snake.svg" alt="Contribution snake" />
 </p>
+<p align="center">
+  <img src="./skeleton.svg" alt="Loading animation" width="100%" />
+</p>
